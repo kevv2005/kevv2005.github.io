@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clear Pass Kenya - Digital Clearance System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-check-double"></i>
+                <span>Clear<span class="highlight">Pass</span> Kenya</span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="active">Home</a>
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#comparison">Comparison</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn btn-outline" onclick="showLoginModal()">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </button>
+                <button class="btn btn-primary" onclick="showRegisterModal()">
+                    <i class="fas fa-user-plus"></i> Register
+                </button>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-particles" id="particles-js"></div>
+        <div class="hero-container">
+            <div class="hero-content animate__animated animate__fadeInUp">
+                <div class="badge">
+                    <span class="badge-icon">🚀</span>
+                    <span>Revolutionizing Kenyan Education</span>
+                </div>
+                <h1>Digital Clearance System for <span class="gradient-text">Kenyan Schools</span></h1>
+                <p class="hero-description">Reduce clearance time from 5 days to 24 hours. Eliminate long queues, paper waste, and administrative bottlenecks with our innovative digital solution.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="80">0</div>
+                        <div class="stat-label">Faster Clearance</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="100">0</div>
+                        <div class="stat-label">Paperless</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">Schools</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="24">0</div>
+                        <div class="stat-label">Hours Only</div>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" onclick="showRegisterModal()">
+                        Get Started Now <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-outline btn-large" onclick="watchDemo()">
+                        <i class="fas fa-play-circle"></i> Watch Demo
+                    </button>
+                </div>
+
+                <div class="trust-badges">
+                    <div class="trust-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Secure & Encrypted</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Support</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-users"></i>
+                        <span>10K+ Users</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image animate__animated animate__fadeInRight">
+                <div class="floating-card card-1">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Library Cleared</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Finance Cleared</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Sports Cleared</span>
+                </div>
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Dashboard Preview" class="main-image">
+                <div class="image-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Why Choose Us</span>
+                <h2 class="section-title">Powerful Features for <span class="gradient-text">Modern Schools</span></h2>
+                <p class="section-description">Everything you need to streamline your school's clearance process in one platform</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                    </div>
+                    <h3>Lightning Fast</h3>
+                    <p>Complete clearance in under 24 hours with our automated multi-department approval system.</p>
+                    <div class="feature-stats">
+                        <span class="stat">5 days → 24 hrs</span>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                    </div>
+                    <h3>Eco-Friendly</h3>
+                    <p>Go completely paperless and reduce your school's carbon footprint significantly.</p>
+                    <div class="feature-stats">
+                        <span class="stat">Save 10K+ trees/year</span>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <h3>Bank-Grade Security</h3>
+                    <p>Your data is encrypted and protected with the latest security protocols.</p>
+                    <div class="feature-stats">
+                        <span class="stat">256-bit encryption</span>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                    </div>
+                    <h3>Access Anywhere</h3>
+                    <p>Track your clearance status from any device - mobile, tablet, or desktop.</p>
+                    <div class="feature-stats">
+                        <span class="stat">100% responsive</span>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <h3>Real-Time Tracking</h3>
+                    <p>Monitor your clearance progress with live updates from all departments.</p>
+                    <div class="feature-stats">
+                        <span class="stat">Live notifications</span>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                    </div>
+                    <h3>Digital Certificates</h3>
+                    <p>Download instantly verifiable digital clearance certificates.</p>
+                    <div class="feature-stats">
+                        <span class="stat">QR code verified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Simple Process</span>
+                <h2 class="section-title">How <span class="gradient-text">Clear Pass</span> Works</h2>
+                <p class="section-description">Four simple steps to complete your clearance digitally</p>
+            </div>
+
+            <div class="steps-container">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <h3>Create Account</h3>
+                        <p>Register with your student credentials and verify your identity</p>
+                        <div class="step-time">Takes 2 minutes</div>
+                    </div>
+                </div>
+
+                <div class="step-connector">
+                    <i class="fas fa-arrow-down"></i>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <h3>View Dashboard</h3>
+                        <p>See all pending departments and requirements at a glance</p>
+                        <div class="step-time">Real-time updates</div>
+                    </div>
+                </div>
+
+                <div class="step-connector">
+                    <i class="fas fa-arrow-down"></i>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-paper-plane"></i>
+                        </div>
+                        <h3>Submit Request</h3>
+                        <p>Send clearance requests to all departments with one click</p>
+                        <div class="step-time">Instant submission</div>
+                    </div>
+                </div>
+
+                <div class="step-connector">
+                    <i class="fas fa-arrow-down"></i>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Get Certificate</h3>
+                        <p>Download your digital clearance certificate instantly</p>
+                        <div class="step-time">Available 24/7</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section id="comparison" class="comparison">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">The Clear Difference</span>
+                <h2 class="section-title">Manual vs <span class="gradient-text">Digital</span></h2>
+                <p class="section-description">See how Clear Pass transforms the clearance experience</p>
+            </div>
+
+            <div class="comparison-grid">
+                <div class="comparison-card manual">
+                    <div class="card-header">
+                        <i class="fas fa-times-circle"></i>
+                        <h3>Manual Process</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul class="comparison-list">
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>5-7 days completion time</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-building"></i>
+                                <span>Visit 10+ offices physically</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-file"></i>
+                                <span>Paper forms & stamps</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <span>Prone to errors & loss</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-money-bill"></i>
+                                <span>High administrative costs</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <div class="inefficiency-meter">
+                            <span>Efficiency: 20%</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 20%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comparison-card digital">
+                    <div class="card-header">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Clear Pass Digital</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul class="comparison-list">
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>24 hours completion time</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-home"></i>
+                                <span>Zero office visits needed</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-leaf"></i>
+                                <span>Fully paperless</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-double"></i>
+                                <span>100% accurate data</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-chart-line"></i>
+                                <span>80% cost reduction</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <div class="efficiency-meter">
+                            <span>Efficiency: 95%</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Demo Dashboard Preview -->
+    <section class="demo-preview">
+        <div class="container">
+            <div class="demo-content">
+                <div class="demo-text">
+                    <span class="section-subtitle">Live Preview</span>
+                    <h2>Experience the <span class="gradient-text">Dashboard</span></h2>
+                    <p>See how students track their clearance progress in real-time</p>
+                    
+                    <div class="demo-features">
+                        <div class="demo-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Live status updates</span>
+                        </div>
+                        <div class="demo-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Department-wise tracking</span>
+                        </div>
+                        <div class="demo-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Instant notifications</span>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="showLoginModal()">
+                        Try Demo <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="demo-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Dashboard Preview">
+                    <div class="demo-overlay">
+                        <div class="status-badge">
+                            <span class="status-dot"></span>
+                            <span>Live Demo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What <span class="gradient-text">Users</span> Say</h2>
+                <p class="section-description">Trusted by students and administrators across Kenya</p>
+            </div>
+
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Clear Pass Kenya saved me from spending 3 days in queues. I completed my clearance in just 4 hours!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+                        <div class="author-info">
+                            <h4>Sarah Akinyi</h4>
+                            <p>Student, University of Nairobi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"As a registrar, this system has reduced our administrative workload by 70%. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                        <div class="author-info">
+                            <h4>James Omondi</h4>
+                            <p>Registrar, Strathmore University</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The library department can now clear students remotely. No more piles of paper forms!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="User">
+                        <div class="author-info">
+                            <h4>Dr. Mary Wanjiku</h4>
+                            <p>Librarian, Kenyatta University</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <button class="slider-btn active" onclick="showTestimonial(0)"></button>
+                <button class="slider-btn" onclick="showTestimonial(1)"></button>
+                <button class="slider-btn" onclick="showTestimonial(2)"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your School's Clearance Process?</h2>
+                <p>Join over 50 schools in Kenya that have already gone digital with Clear Pass</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-large" onclick="showRegisterModal()">
+                        Get Started Free <i class="fas fa-rocket"></i>
+                    </button>
+                    <button class="btn btn-outline btn-large" onclick="scheduleDemo()">
+                        Schedule Demo <i class="fas fa-calendar"></i>
+                    </button>
+                </div>
+                <div class="cta-note">
+                    <i class="fas fa-info-circle"></i>
+                    <span>No credit card required. Free for the first 100 students.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-check-double"></i>
+                        <span>Clear<span class="highlight">Pass</span> Kenya</span>
+                    </div>
+                    <p>Revolutionizing school clearance through digital transformation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">API Status</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nairobi, Kenya</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+254 700 000 000</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@clearpasskenya.co.ke</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Clear Pass Kenya. All rights reserved. Made with <i class="fas fa-heart" style="color: #ff4d4d;"></i> for Kenyan education.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Welcome Back! 👋</h2>
+                <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm" onsubmit="handleLogin(event)">
+                    <div class="form-group">
+                        <label for="loginEmail">
+                            <i class="fas fa-envelope"></i>
+                            Email Address
+                        </label>
+                        <input type="email" id="loginEmail" required placeholder="Enter your email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="loginPassword">
+                            <i class="fas fa-lock"></i>
+                            Password
+                        </label>
+                        <input type="password" id="loginPassword" required placeholder="Enter your password">
+                        <span class="password-toggle" onclick="togglePassword('loginPassword')">
+                            <i class="fas fa-eye"></i>
+                        </span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="userType">
+                            <i class="fas fa-user-tag"></i>
+                            Login as
+                        </label>
+                        <select id="userType" required class="styled-select">
+                            <option value="" disabled selected>Select your role</option>
+                            <option value="student">🎓 Student</option>
+                            <option value="admin">👑 Administrator</option>
+                            <option value="librarian">📚 Librarian</option>
+                            <option value="bursar">💰 Bursar</option>
+                            <option value="dean">👔 Dean of Students</option>
+                        </select>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox" checked>
+                            <span class="checkmark"></span>
+                            Remember me
+                        </label>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Login to Dashboard
+                    </button>
+                </form>
+
+                <div class="modal-footer">
+                    <p>Don't have an account? <a href="#" onclick="switchToRegister()">Register here</a></p>
+                </div>
+
+                <div class="demo-credentials">
+                    <p>Demo Credentials:</p>
+                    <div class="credential-badges">
+                        <span class="badge">student@demo.com / pass123</span>
+                        <span class="badge">admin@demo.com / pass123</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create Account 🚀</h2>
+                <span class="close" onclick="closeModal('registerModal')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="registerForm" onsubmit="handleRegister(event)">
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="regFirstName">
+                                <i class="fas fa-user"></i>
+                                First Name
+                            </label>
+                            <input type="text" id="regFirstName" required placeholder="John">
+                        </div>
+                        <div class="form-group half">
+                            <label for="regLastName">
+                                <i class="fas fa-user"></i>
+                                Last Name
+                            </label>
+                            <input type="text" id="regLastName" required placeholder="Doe">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="regEmail">
+                            <i class="fas fa-envelope"></i>
+                            Email Address
+                        </label>
+                        <input type="email" id="regEmail" required placeholder="you@example.com">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="regPassword">
+                                <i class="fas fa-lock"></i>
+                                Password
+                            </label>
+                            <input type="password" id="regPassword" required placeholder="••••••••">
+                        </div>
+                        <div class="form-group half">
+                            <label for="regConfirmPassword">
+                                <i class="fas fa-lock"></i>
+                                Confirm
+                            </label>
+                            <input type="password" id="regConfirmPassword" required placeholder="••••••••">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="regUserType">
+                            <i class="fas fa-user-tag"></i>
+                            Register as
+                        </label>
+                        <select id="regUserType" required class="styled-select" onchange="toggleStudentFields()">
+                            <option value="" disabled selected>Select your role</option>
+                            <option value="student">🎓 Student</option>
+                            <option value="admin">👑 Administrator</option>
+                            <option value="librarian">📚 Librarian</option>
+                            <option value="bursar">💰 Bursar</option>
+                            <option value="dean">👔 Dean of Students</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="studentFields" style="display: none;">
+                        <label for="regNumber">
+                            <i class="fas fa-id-card"></i>
+                            Registration Number
+                        </label>
+                        <input type="text" id="regNumber" placeholder="e.g., CS/2020/001">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="institution">
+                            <i class="fas fa-university"></i>
+                            Institution
+                        </label>
+                        <select id="institution" class="styled-select">
+                            <option value="" disabled selected>Select your school</option>
+                            <option value="uon">University of Nairobi</option>
+                            <option value="ku">Kenyatta University</option>
+                            <option value="strath">Strathmore University</option>
+                            <option value="jkUAT">JKUAT</option>
+                            <option value="mku">Mount Kenya University</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group terms">
+                        <label class="checkbox-container">
+                            <input type="checkbox" required>
+                            <span class="checkmark"></span>
+                            I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-user-plus"></i>
+                        Create Account
+                    </button>
+                </form>
+
+                <div class="modal-footer">
+                    <p>Already have an account? <a href="#" onclick="switchToLogin()">Login here</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Student Dashboard (Hidden by default) -->
+    <div id="studentDashboard" style="display: none;">
+        <!-- Will be loaded dynamically -->
+    </div>
+
+    <!-- Admin Panel (Hidden by default) -->
+    <div id="adminPanel" style="display: none;">
+        <!-- Will be loaded dynamically -->
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
